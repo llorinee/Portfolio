@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Loraine Calvo | UI/UX Portfolio</title>
+<meta name="claude:search" content="A UI/UX and graphic design portfolio for a BSIT student in Cebu. Pink, off-white and near-black colors. Work sits in stacked folders: Figma projects, personal edits, organization edits, and a 3D ID model. Includes a resume section and a top navigation bar. Works on phones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="logo" href="#home" aria-label="Loraine Calvo, home">LC</a>
+  <nav class="links" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#work">Work</a>
+    <a href="#resume">Resume</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="status"><i aria-hidden="true"></i>UI/UX &amp; Graphic Design · Dalaguete, Cebu</p>
+      <h1><span>Pixels in <mark>Figma</mark>.</span> <span>Lines in code.</span></h1>
+      <p class="role">Hi, I’m Loraine Calvo. I plan clear, easy-to-use screens, then build them with HTML and CSS.</p>
+      <p class="tags"><span>Wireframes</span><span>Prototypes</span><span>Layouts</span></p>
+      <p class="school">Fourth-year BSIT, Cebu Technological University – Argao Campus.</p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#work">See my projects</a>
+        <a class="btn btn-line" href="#resume">Resume</a>
+      </div>
+    </div>
+    <div class="preview" role="group" aria-roledescription="carousel" aria-label="Preview of my work">
+      <div class="slides" id="slides" tabindex="0"></div>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section id="work" class="work" aria-labelledby="h-work">
+    <h2 id="h-work">My work</h2>
+    <p class="intro">Scroll down and tap a folder to open it.</p>
+    <div class="stack">
+      <details class="folder f-cloud" name="folders">
+        <summary><span class="tab" id="count-projects"></span><span class="ftitle">Projects</span><span class="fsub">My Figma designs. Each file opens in Figma.</span></summary>
+        <div class="files" data-group="projects"></div>
+      </details>
+      <details class="folder f-pink" name="folders">
+        <summary><span class="tab" id="count-personal"></span><span class="ftitle">Personal edits</span><span class="fsub">Pictures of my own edits</span></summary>
+        <div class="files" data-group="personal"></div>
+      </details>
+      <details class="folder f-ink" name="folders">
+        <summary><span class="tab" id="count-organization"></span><span class="ftitle">Organization edits</span><span class="fsub">Pictures of my layouts for the Parsers Organization</span></summary>
+        <div class="files" data-group="organization"></div>
+      </details>
+      <details class="folder f-cloud" name="folders">
+        <summary><span class="tab" id="count-model"></span><span class="ftitle">3D ID model</span><span class="fsub">Front and back views of my 3D ID</span></summary>
+        <div class="files" data-group="model"></div>
+      </details>
+    </div>
+  </section>
+
+  <section id="resume" class="resume" aria-labelledby="h-resume">
+    <h2 id="h-resume">Resume</h2>
+    <p>My education, projects, certifications, and skills on one page.</p>
+    <a class="btn btn-solid" id="resume-btn" href="#resume">Download resume</a>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="h-about">
+    <h2 id="h-about">About me</h2>
+    <p class="lead">I’m looking for an on-the-job training placement in UI/UX design.</p>
+    <p>I plan a screen, test whether people can use it, and fix what gets in their way. I’ve also been the front-end developer on a team project, so I design with the build in mind. I’m a member of the Graphics and Layout Committee of the Parsers Organization (A.Y. 2025–2026).</p>
+  </section>
+
+  <section id="skills" class="skills" aria-labelledby="h-skills">
+    <h2 id="h-skills">Skills</h2>
+    <ul class="skill-grid">
+      <li><strong>UI/UX design</strong>Planning screens people can use easily</li>
+      <li><strong>Visual design</strong>Colors, type, and spacing that look good</li>
+      <li><strong>Figma</strong>Screens, components, and prototypes</li>
+      <li><strong>Wireframing</strong>Mapping screens and flows first</li>
+      <li><strong>Prototyping</strong>Clickable designs to test ideas</li>
+      <li><strong>Graphic layout</strong>Posters and organization graphics</li>
+      <li><strong>HTML</strong>Page structure for the web</li>
+      <li><strong>CSS</strong>Styling that works on phones</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Let’s connect</h2>
+    <p>Send me a message or find me on social media.</p>
+    <ul class="socials" id="socials"></ul>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Loraine Calvo</span>
+  <span>Dalaguete, Cebu, Philippines</span>
+</footer>
+
+<dialog id="lightbox" aria-label="Picture viewer">
+  <button type="button" class="close" id="lb-close" aria-label="Close picture">×</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
